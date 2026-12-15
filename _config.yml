@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Zhilong Liu's Website"
 title_separator          : "-"
 name                     : &name "Zhilong Liu"
-description              : &description "Ph.D. Candidate"
+description              : &description "Wireless Communications Researcher"
 url                      : https://zhill-00.github.io/ZhiLL_00.github.io/
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ZhiLL-00/ZhiLL_00.github.io"
@@ -27,7 +27,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Zhilong Liu"
   pronouns         : # example: "she/her"  
-  bio              : "Ph.D. Candidate, Beijing Jiaotong University"
+  bio              : "Wireless Communications Researcher"
   location         : "Beijing, China"
   employer         : "Beijing Jiaotong University"
   uri              : 
