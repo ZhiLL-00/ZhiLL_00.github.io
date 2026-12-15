@@ -56,9 +56,11 @@ Awards
 ======
 **[Baosteel Outstanding Student Special Award](https://news.bjtu.edu.cn/info/1152/52460.htm)**, 2026 (宝钢优秀学生特等奖)
 
+**National Scholarship**, Ministry of Education of China, 2026 (国家奖学金)
+
 **National Scholarship**, Ministry of Education of China, 2025 (国家奖学金)
 
-**CSC Scholarship-Visting PhD Student**, 2024 (Co-supervisor: Arumugam Nallanathan)
+**CSC Scholarship**, 2024 (国家公派留学奖学金)
 
 **National Scholarship**, Ministry of Education of China, 2023 (国家奖学金)
 
